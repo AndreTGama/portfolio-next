@@ -1,0 +1,14 @@
+
+.dark-button {
+  background: var(--background);
+  &:hover {
+    background: transparent;
+  }
+}
+
+.light-button {
+  background: transparent;
+  &:hover {
+    background: var(--background);
+  }
+}

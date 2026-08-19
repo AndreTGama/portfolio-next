@@ -1,14 +1,14 @@
 import Button from "@/components/ui/Button/Button";
+import DarkButton from "@/components/ui/Button/DarkButton";
 
 export default function HeroActions() {
     return (
         <div className="mt-10 flex flex-wrap gap-4">
-            <Button
+            <DarkButton
                 href="#projects"
-                variant="primary"
             >
                 View Projects
-            </Button>
+            </DarkButton>
 
             <Button
                 href="/resume.pdf"

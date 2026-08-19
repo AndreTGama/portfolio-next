@@ -1,15 +1,25 @@
 @import "tailwindcss";
+@import "./buttons.css";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+@theme {
+  --color-background: var(--background);
+  --color-background-dark: rgb(34, 34, 34);
+}
+
+:root {
+  --background: rgb(230, 230, 230);
+}
+
 html {
-  background: rgb(230, 230, 230);
+  background: var(--background);
 }
 
 html.dark {
-  background: rgb(34, 34, 34);
+  --background: var(--color-background-dark);
 }
 
 body {
-  background: inherit;
+  background: var(--background);
 }

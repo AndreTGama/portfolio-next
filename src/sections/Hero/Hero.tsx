@@ -21,6 +21,7 @@ export default function Hero() {
               {t("hero.textTwo")}
             </p>
           </div>
+          <HeroActions />
         </div>
 
         <div className="hidden md:flex md:w-2/5 justify-end">
@@ -32,7 +33,6 @@ export default function Hero() {
           />
         </div>
       </div>
-      <HeroActions />
     </section>
   );
 }
