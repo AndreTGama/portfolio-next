@@ -20,5 +20,16 @@
             "viewProjects": "Ver Projetos",
             "downloadResume": "Baixar Currículo"
         }
+    },
+    "about": {
+        "title": "Sobre",
+        "headline": {
+            "title": "Construo software com foco em escalabilidade, manutenibilidade e impacto no mundo real.",
+            "content": "Ao longo dos anos, trabalhei em desenvolvimento web, APIs, infraestrutura em nuvem e arquitetura de software. Minha experiência profissional é principalmente centrada em PHP, Laravel e AWS, enquanto também trabalhei com React, Next.js, Vite.js, Node.js, .NET e Azure.",
+            "interest": "Estou particularmente interessado em arquitetura limpa, design de sistemas e resolução de problemas complexos por meio de soluções simples e sustentáveis."
+        },
+        "description": "Sou Software Engineer do Brasil, com experiência no desenvolvimento de aplicações web, APIs e sistemas escaláveis.",
+        "description2": "Minha experiência profissional é principalmente focada em PHP, Laravel e AWS, mas também trabalhei com React, Next.js, Vite.js, Node.js, .NET, Azure e outras tecnologias modernas."
     }
+
 }

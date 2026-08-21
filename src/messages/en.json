@@ -20,5 +20,15 @@
             "viewProjects": "View Projects",
             "downloadResume": "Download Resume"
         }
+    },
+    "about": {
+        "title": "About",
+        "headline": {
+            "title": "I build software with a focus on scalability, maintainability and real-world impact.",
+            "content": "Over the years, I've worked across web development, APIs, cloud infrastructure and software architecture. My professional experience is mainly centered around PHP, Laravel and AWS, while I've also worked with React, Next.js, Vite.js, Node.js, .NET and Azure.",
+            "interest": "I'm particularly interested in clean architecture, system design and solving complex problems through simple and maintainable solutions."
+        },
+        "description": "I'm a Software Engineer from Brazil with experience building web applications, APIs and scalable systems.",
+        "description2": "My professional experience is mainly focused on PHP, Laravel and AWS, while my background also includes React, Next.js, Vite.js, Node.js, .NET, Azure and other modern technologies."
     }
 }

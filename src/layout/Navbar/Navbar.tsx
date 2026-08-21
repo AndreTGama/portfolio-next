@@ -8,7 +8,7 @@ export default function Navbar() {
   const t = useTranslations("header");
   return (
     <header className="">
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-4 md:gap-4 md:divide-x md:divide-zinc-300">
+      <div className="grid grid-cols-1 gap-6 md:grid-cols-4 md:gap-4 md:divide-x">
         <div className="col-span-1 p-1 text-center md:col-span-2 md:p-8 md:text-left">
           <span className="text-5xl font-bold leading-none sm:text-6xl md:text-7xl lg:text-8xl">
             André Gama
