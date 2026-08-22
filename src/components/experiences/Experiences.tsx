@@ -49,15 +49,17 @@ export default function ExperienceTimeline() {
 
   return (
     <div>
-      <ol className="relative border-s border-gray-300 dark:border-gray-700">
+      {/* Borda lateral ativada apenas do breakpoint md para cima */}
+      <ol className="relative border-s-0 border-gray-300 dark:border-gray-700 md:border-s">
         {contentList.map((experience: Experience, index: number) => (
           <li
             key={experience.year}
-            className={
-              index !== contentList.length - 1 ? "mb-10 ms-8" : "ms-8"
-            }
+            className={`flex flex-col items-center text-center md:block md:text-left ${
+              index !== contentList.length - 1 ? "mb-10" : ""
+            } md:ms-8`}
           >
-            <span className="absolute -start-5 flex h-10 w-10 items-center justify-center rounded-full bg-blue-300 ring-10 ring-blue-500">
+            {/* Ícone: relativo no mobile (muda a ordem no fluxo) e absoluto à esquerda no desktop */}
+            <span className="static mb-3 flex h-10 w-10 items-center justify-center rounded-full bg-blue-300 ring-8 ring-blue-500 md:absolute md:-start-5 md:mb-0">
               {renderIcon(experience.type)}
             </span>
 
