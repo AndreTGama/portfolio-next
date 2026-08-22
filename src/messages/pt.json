@@ -24,12 +24,59 @@
     "about": {
         "title": "Sobre",
         "headline": {
-            "title": "Construo software com foco em escalabilidade, manutenibilidade e impacto no mundo real.",
-            "content": "Ao longo dos anos, trabalhei em desenvolvimento web, APIs, infraestrutura em nuvem e arquitetura de software. Minha experiência profissional é principalmente centrada em PHP, Laravel e AWS, enquanto também trabalhei com React, Next.js, Vite.js, Node.js, .NET e Azure.",
-            "interest": "Estou particularmente interessado em arquitetura limpa, design de sistemas e resolução de problemas complexos por meio de soluções simples e sustentáveis."
+            "title": "Engenheiro de Software focado em sistemas de alto desempenho, arquitetura limpa e infraestrutura em nuvem.",
+            "content": "Atuo no desenvolvimento end-to-end de aplicações web escaláveis, APIs RESTful e microsserviços desde 2019. Minha expertise principal é centrada no ecossistema PHP (Laravel), .NET Core e AWS / Azure, combinando a entrega do backend com frontends modernos em React e Next.js.",
+            "differential": {
+                "title": "Diferenciais e Impacto Técnico:",
+                "content": [
+                    "Performance & Otimização: Otimização de bancos de dados (MySQL/PostgreSQL) e refatoração de APIs, gerando redução de até 40% no tempo de resposta e ganhos de 60% em consultas críticas.",
+                    "Arquitetura & Qualidade: Aplicação prática de DDD, Clean Architecture, SOLID e mensageria (RabbitMQ) para criar sistemas resilientes e desacoplados.",
+                    "DevOps & Nuvem: Estruturação de pipelines CI/CD, containerização com Docker e gestão de infraestrutura em nuvem."
+                ],
+                "footer": "Busco resolver problemas complexos por meio de código limpo, sustentável e focado em gerar valor mensurável para o negócio."
+            }
         },
         "description": "Sou Software Engineer do Brasil, com experiência no desenvolvimento de aplicações web, APIs e sistemas escaláveis.",
         "description2": "Minha experiência profissional é principalmente focada em PHP, Laravel e AWS, mas também trabalhei com React, Next.js, Vite.js, Node.js, .NET, Azure e outras tecnologias modernas."
+    },
+    "experiences": {
+        "title": "Jornada Profissional & Formação",
+        "content": [
+            {
+                "year": "2016 - 2020",
+                "title": "Engenharia da Computação",
+                "type": "education",
+                "description": "Graduação focada nos fundamentos de arquitetura de computadores, algoritmos, estruturas de dados, redes e engenharia de software na Unisal.",
+                "technologies": "C / C++ · Algoritmos · Banco de Dados"
+            },
+            {
+                "year": "2019",
+                "title": "Estágio em Desenvolvimento de Software",
+                "type": "work",
+                "description": "Início da trajetória profissional desenvolvendo aplicações web e sistemas internos na Next Tecnologia, adquirindo prática com modelagem de dados e backend.",
+                "technologies": "PHP · MySQL · JavaScript"
+            },
+            {
+                "year": "2020 - 2023",
+                "title": "Desenvolvedor de Software Jr.",
+                "type": "work",
+                "description": "Construção e manutenção de microsserviços e APIs REST em Laravel. Otimização de consultas MySQL/PostgreSQL e integração segura entre sistemas.",
+                "technologies": "PHP · Laravel · MySQL · PostgreSQL · REST APIs"
+            },
+            {
+                "year": "2023 - 2024",
+                "title": "Pós-Graduação em Arquitetura .NET com Azure",
+                "type": "education",
+                "description": "Especialização na FIAP cobrindo Clean Architecture, DDD, TDD, microservices em .NET Core, Docker, Kubernetes, CI/CD e mensageria (RabbitMQ / Service Bus).",
+                "technologies": ".NET Core · C# · Azure · Docker · DDD · RabbitMQ"
+            },
+            {
+                "year": "2023 - Atualmente",
+                "title": "Desenvolvedor Pleno / Engenheiro de Software",
+                "type": "work",
+                "description": "Redução de 40% no tempo de resposta de APIs internas via refatoração e otimização da lógica de negócio. Ganhos de até 60% na velocidade de consultas de banco de dados e modernização de legado com React e Next.js.",
+                "technologies": "Laravel · .NET · React · Next.js · AWS · Docker · CI/CD"
+            }
+        ]
     }
-
 }

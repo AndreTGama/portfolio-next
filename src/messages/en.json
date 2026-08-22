@@ -24,11 +24,59 @@
     "about": {
         "title": "About",
         "headline": {
-            "title": "I build software with a focus on scalability, maintainability and real-world impact.",
-            "content": "Over the years, I've worked across web development, APIs, cloud infrastructure and software architecture. My professional experience is mainly centered around PHP, Laravel and AWS, while I've also worked with React, Next.js, Vite.js, Node.js, .NET and Azure.",
-            "interest": "I'm particularly interested in clean architecture, system design and solving complex problems through simple and maintainable solutions."
+            "title": "Software Engineer focused on high-performance systems, clean architecture and cloud infrastructure.",
+            "content": "Building end-to-end scalable web applications, RESTful APIs and microservices since 2019. My main expertise is centered around the PHP (Laravel), .NET Core and AWS / Azure ecosystem, combining backend delivery with modern frontends in React and Next.js.",
+            "differential": {
+                "title": "Differentials and Technical Impact:",
+                "content": [
+                    "Performance & Optimization: Database optimization (MySQL/PostgreSQL) and API refactoring, resulting in up to 40% reduction in response time and 60% gains in critical queries.",
+                    "Architecture & Quality: Practical application of DDD, Clean Architecture, SOLID and messaging (RabbitMQ) to create resilient and decoupled systems.",
+                    "DevOps & Cloud: Structuring CI/CD pipelines, containerization with Docker and cloud infrastructure management."
+                ],
+                "footer": "I strive to solve complex problems through clean, sustainable code focused on delivering measurable business value."
+            }
         },
         "description": "I'm a Software Engineer from Brazil with experience building web applications, APIs and scalable systems.",
         "description2": "My professional experience is mainly focused on PHP, Laravel and AWS, while my background also includes React, Next.js, Vite.js, Node.js, .NET, Azure and other modern technologies."
+    },
+    "experiences": {
+        "title": "Career Journey & Education",
+        "content": [
+        {
+            "year": "2016 - 2020",
+            "title": "B.S. in Computer Engineering",
+            "type": "education",
+            "description": "Graduated with a focus on computer architecture, algorithms, data structures, networking, and core software engineering principles at Unisal.",
+            "technologies": "C / C++ · Algorithms · Relational Databases"
+        },
+        {
+            "year": "2019",
+            "title": "Software Development Intern",
+            "type": "work",
+            "description": "Began professional career developing web applications and internal systems at Next Tecnologia, gaining hands-on practice with database modeling and backend architecture.",
+            "technologies": "PHP · MySQL · JavaScript"
+        },
+        {
+            "year": "2020 - 2023",
+            "title": "Junior Software Developer",
+            "type": "work",
+            "description": "Built and maintained microservices and RESTful APIs in Laravel. Optimized MySQL and PostgreSQL queries while ensuring secure integrations across legacy systems.",
+            "technologies": "PHP · Laravel · MySQL · PostgreSQL · REST APIs"
+        },
+        {
+            "year": "2023 - 2024",
+            "title": "Postgraduate Degree in .NET Architecture & Azure",
+            "type": "education",
+            "description": "Specialized at FIAP covering Clean Architecture, DDD, TDD, .NET Core microservices, Docker, Kubernetes, CI/CD pipelines, and asynchronous messaging (RabbitMQ / Service Bus).",
+            "technologies": ".NET Core · C# · Azure · Docker · DDD · RabbitMQ"
+        },
+        {
+            "year": "2023 - Present",
+            "title": "Mid-Level Software Engineer",
+            "type": "work",
+            "description": "Reduced internal API response times by 40% through core logic refactoring. Improved critical database query speeds by up to 60% and spearheaded legacy system modernizations using React and Next.js.",
+            "technologies": "Laravel · .NET · React · Next.js · AWS · Docker · CI/CD"
+        }
+        ]
     }
 }
