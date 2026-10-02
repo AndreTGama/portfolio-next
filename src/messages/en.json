@@ -78,5 +78,11 @@
             "technologies": "Laravel · .NET · React · Next.js · AWS · Docker · CI/CD"
         }
         ]
+    },
+    "projects": {
+        "title": "Projects",
+        "buttons": {
+            "viewProjects": "View Projects"
+        }
     }
 }

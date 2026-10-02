@@ -10,6 +10,9 @@
 
 :root {
   --background: rgb(230, 230, 230);
+  --foreground: rgb(24, 24, 24);
+  --button-hover-background: rgb(34, 34, 34);
+  --button-hover-foreground: rgb(245, 245, 245);
 }
 
 html {
@@ -18,6 +21,9 @@ html {
 
 html.dark {
   --background: var(--color-background-dark);
+  --foreground: rgb(245, 245, 245);
+  --button-hover-background: rgb(230, 230, 230);
+  --button-hover-foreground: rgb(24, 24, 24);
 }
 
 body {

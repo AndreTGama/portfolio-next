@@ -1,8 +1,12 @@
 
 .dark-button {
-  background: var(--background);
+  background: transparent;
+  color: var(--foreground);
+  border-color: currentColor;
+
   &:hover {
-    background: transparent;
+    background: var(--button-hover-background);
+    color: var(--button-hover-foreground);
   }
 }
 

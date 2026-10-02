@@ -10,6 +10,7 @@ export default function HeroActions() {
                 href="#projects"
             >
                 {t("hero.viewProjects")}
+                <span aria-hidden>↗</span>
             </DarkButton>
 
             <Button
@@ -17,6 +18,7 @@ export default function HeroActions() {
                 variant="secondary"
             >
                 {t("hero.downloadResume")}
+                <span aria-hidden>↗</span>
             </Button>
         </div>
     );
