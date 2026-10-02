@@ -1,22 +1,23 @@
+@layer components {
+  .dark-button {
+    background: var(--color-background-dark);
+    color: var(--color-light);
+    border-color: currentColor;
 
-.dark-button {
-  background: var(--color-background-dark);
-  color: rgb(245, 245, 245);
-  border-color: currentColor;
+    &:hover {
+      background: transparent;
+      color: var(--foreground);
+    }
+  }
 
-  &:hover {
+  .light-button {
     background: transparent;
     color: var(--foreground);
-  }
-}
+    border-color: currentColor;
 
-.light-button {
-  background: transparent;
-  color: var(--foreground);
-  border-color: currentColor;
-
-  &:hover {
-    background: var(--button-hover-background);
-    color: var(--button-hover-foreground);
+    &:hover {
+      background: var(--button-hover-background);
+      color: var(--button-hover-foreground);
+    }
   }
 }

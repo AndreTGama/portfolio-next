@@ -93,6 +93,34 @@
         "pagination": "Project pages",
         "goToPage": "Go to page {page}"
     },
+    "blog": {
+        "title": "Blog",
+        "underConstruction": "Under construction",
+        "by": "By {author}",
+        "backToBlog": "Back to blog",
+        "empty": "No posts found."
+    },
+    "contact": {
+        "title": "Contact",
+        "headline": "Let's talk?",
+        "description": "Have a project, a job opening or just want to chat about architecture and backend? Send me a message and I'll get back to you as soon as possible.",
+        "form": {
+            "name": "Name",
+            "namePlaceholder": "Your name",
+            "email": "Email",
+            "emailPlaceholder": "you@email.com",
+            "subject": "Subject",
+            "subjectPlaceholder": "What would you like to talk about?",
+            "message": "Message",
+            "messagePlaceholder": "Write your message...",
+            "submit": "Send message"
+        }
+    },
+    "notFound": {
+        "title": "Page not found",
+        "description": "The page you are looking for doesn't exist or has been removed.",
+        "backHome": "Back to home"
+    },
     "general": {
         "projectsCarousel": "Available projects",
         "loading": "Loading...",

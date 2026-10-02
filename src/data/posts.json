@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "slug": "otimizando-consultas-mysql-laravel",
+    "title": "Otimizando consultas MySQL em aplicações Laravel",
+    "excerpt": "Como identificar N+1, usar eager loading do jeito certo e criar índices que realmente fazem diferença no tempo de resposta da sua API.",
+    "thumbnail": "/images/blog/1.jpg",
+    "author": "André Gama",
+    "category": "Artigo",
+    "publishedAt": "2026-09-23",
+    "tags": ["Laravel", "MySQL"],
+    "content": [
+      "Grande parte dos problemas de performance em APIs Laravel não está no PHP, e sim no banco de dados. Uma única tela pode disparar dezenas de consultas sem que ninguém perceba durante o desenvolvimento.",
+      "O primeiro vilão é o famoso N+1: você busca uma lista de registros e, para cada um deles, o Eloquent faz uma nova consulta para carregar um relacionamento. Com 10 itens isso passa despercebido; com 1.000, a resposta da API pode levar segundos.",
+      "A solução mais direta é o eager loading com o método with(). Em vez de N consultas adicionais, o Eloquent carrega todos os relacionamentos de uma vez. Ferramentas como o Laravel Debugbar ou o Telescope ajudam a enxergar exatamente quantas consultas cada requisição executa.",
+      "Depois disso, vale olhar para os índices. Rode EXPLAIN nas consultas mais lentas e verifique se as colunas usadas em WHERE, JOIN e ORDER BY estão indexadas. Um índice composto bem escolhido pode reduzir drasticamente o tempo de uma consulta crítica."
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "clean-architecture-na-pratica",
+    "title": "Clean Architecture na prática: separando domínio de infraestrutura",
+    "excerpt": "Um exemplo real de como organizar casos de uso, repositórios e adaptadores sem transformar o projeto em um labirinto de pastas.",
+    "thumbnail": "/images/blog/2.jpg",
+    "author": "André Gama",
+    "category": "Artigo",
+    "publishedAt": "2026-09-10",
+    "tags": ["Arquitetura", "DDD"],
+    "content": [
+      "Clean Architecture costuma assustar porque muitos exemplos na internet transformam um CRUD simples em vinte arquivos. Mas a ideia central é bem mais simples: as regras de negócio não devem depender de detalhes como framework, banco de dados ou filas.",
+      "Na prática, isso significa ter um núcleo de domínio com entidades e casos de uso que não conhecem o Eloquent, o Entity Framework ou qualquer biblioteca externa. Esse núcleo define interfaces, como um repositório, e a camada de infraestrutura fornece a implementação.",
+      "O ganho aparece nos testes e na manutenção: dá para testar um caso de uso sem subir banco, e trocar um provedor de e-mail ou de armazenamento não exige mexer na regra de negócio.",
+      "A dica é começar pequeno. Separe primeiro os casos de uso mais importantes e deixe o restante evoluir conforme a necessidade, em vez de impor a estrutura completa em todo o projeto desde o primeiro dia."
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "mensageria-com-rabbitmq",
+    "title": "Desacoplando serviços com RabbitMQ",
+    "excerpt": "Filas, exchanges e retries: o básico que você precisa saber para tirar processamento pesado do ciclo de request da sua aplicação.",
+    "thumbnail": "/images/blog/3.jpg",
+    "author": "André Gama",
+    "category": "Tutorial",
+    "publishedAt": "2026-08-27",
+    "tags": ["RabbitMQ", "Microsserviços"],
+    "content": [
+      "Nem todo processamento precisa acontecer enquanto o usuário espera a resposta. Envio de e-mails, geração de relatórios e integrações com sistemas externos são ótimos candidatos para rodar de forma assíncrona.",
+      "O RabbitMQ funciona como um intermediário: a aplicação publica uma mensagem em uma exchange, que a encaminha para uma ou mais filas de acordo com regras de roteamento. Consumidores independentes leem essas filas e processam as mensagens no seu próprio ritmo.",
+      "Um ponto essencial é pensar em falhas desde o início. Configure retries com intervalo crescente e uma dead letter queue para mensagens que falharem repetidamente, assim nada se perde e fica fácil investigar o que deu errado.",
+      "Com isso, a API responde rápido, os serviços ficam desacoplados e você ganha a liberdade de escalar consumidores conforme o volume de mensagens cresce."
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "portfolio-com-next-e-tailwind",
+    "title": "Construindo este portfólio com Next.js, next-intl e Tailwind v4",
+    "excerpt": "As decisões por trás do projeto: internacionalização, tema claro/escuro e consumo da API do GitHub para listar os repositórios.",
+    "thumbnail": "/images/blog/4.jpg",
+    "author": "André Gama",
+    "category": "Projeto",
+    "publishedAt": "2026-08-20",
+    "tags": ["Next.js", "Tailwind"],
+    "content": [
+      "Este portfólio nasceu da vontade de ter um espaço simples para mostrar projetos e compartilhar o que venho aprendendo. A base escolhida foi o Next.js com App Router, pela facilidade de combinar páginas estáticas e componentes interativos.",
+      "Para a internacionalização usei o next-intl, que organiza as traduções em arquivos JSON por idioma e resolve as rotas com o prefixo do locale. Assim, o mesmo conteúdo é servido em português e inglês sem duplicar páginas.",
+      "O tema claro e escuro é controlado por variáveis CSS e pelo Tailwind v4, o que permite trocar toda a paleta mudando apenas alguns tokens. Já a seção de projetos consome a API pública do GitHub para listar os repositórios automaticamente.",
+      "O próximo passo é este blog, que vai consumir uma API própria para publicar artigos sobre backend, arquitetura e boas práticas."
+    ]
+  }
+]

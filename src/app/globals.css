@@ -6,6 +6,7 @@
 @theme {
   --color-background: var(--background);
   --color-background-dark: rgb(34, 34, 34);
+  --color-light: rgb(245, 245, 245);
   --color-foreground: var(--foreground);
 }
 
