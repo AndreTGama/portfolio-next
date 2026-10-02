@@ -83,6 +83,14 @@
         "title": "Projetos",
         "buttons": {
             "viewProjects": "Ver Projetos"
-        }
+        },
+        "loading": "Carregando repositórios do GitHub...",
+        "error": "Não foi possível carregar os repositórios do GitHub.",
+        "retry": "Tentar novamente",
+        "empty": "Nenhum repositório público encontrado.",
+        "noDescription": "Sem descrição.",
+        "noLanguage": "Não especificada",
+        "pagination": "Páginas de projetos",
+        "goToPage": "Ir para a página {page}"
     }
 }

@@ -10,9 +10,9 @@ export default function DarkButton({
   return (
     <Link
       href={href}
-      className={`dark-button inline-flex items-center gap-2 px-8 py-4 text-sm font-bold uppercase tracking-wider transition-colors border border-white text-foreground hover:bg-transparent`}
+      className="dark-button inline-flex items-center gap-2 border px-8 py-4 text-sm font-bold uppercase tracking-wider transition-colors"
     >
-      {children}  
+      {children}
     </Link>
   );
 }

@@ -6,6 +6,7 @@
 @theme {
   --color-background: var(--background);
   --color-background-dark: rgb(34, 34, 34);
+  --color-foreground: var(--foreground);
 }
 
 :root {
@@ -28,4 +29,5 @@ html.dark {
 
 body {
   background: var(--background);
+  color: var(--foreground);
 }

@@ -83,6 +83,14 @@
         "title": "Projects",
         "buttons": {
             "viewProjects": "View Projects"
-        }
+        },
+        "loading": "Loading GitHub repositories...",
+        "error": "Could not load the GitHub repositories.",
+        "retry": "Try again",
+        "empty": "No public repositories found.",
+        "noDescription": "No description provided.",
+        "noLanguage": "Not specified",
+        "pagination": "Project pages",
+        "goToPage": "Go to page {page}"
     }
 }

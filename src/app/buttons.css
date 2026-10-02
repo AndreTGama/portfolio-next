@@ -1,5 +1,16 @@
 
 .dark-button {
+  background: var(--color-background-dark);
+  color: rgb(245, 245, 245);
+  border-color: currentColor;
+
+  &:hover {
+    background: transparent;
+    color: var(--foreground);
+  }
+}
+
+.light-button {
   background: transparent;
   color: var(--foreground);
   border-color: currentColor;
@@ -7,12 +18,5 @@
   &:hover {
     background: var(--button-hover-background);
     color: var(--button-hover-foreground);
-  }
-}
-
-.light-button {
-  background: transparent;
-  &:hover {
-    background: var(--background);
   }
 }
