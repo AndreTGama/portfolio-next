@@ -92,5 +92,17 @@
         "noLanguage": "Não especificada",
         "pagination": "Páginas de projetos",
         "goToPage": "Ir para a página {page}"
+    },
+    "general": {
+        "projectsCarousel": "Projetos disponíveis",
+        "loading": "Carregando...",
+        "error": "Ocorreu um erro. Por favor, tente novamente.",
+        "retry": "Tentar novamente",
+        "empty": {
+            "noData": "Nenhum dado encontrado.",
+            "noProjects": "Nenhum projeto encontrado.",
+            "noPosts": "Nenhuma postagem encontrada.",
+            "noDescription": "Sem descrição."
+        }
     }
 }

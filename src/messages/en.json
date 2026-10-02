@@ -92,5 +92,17 @@
         "noLanguage": "Not specified",
         "pagination": "Project pages",
         "goToPage": "Go to page {page}"
+    },
+    "general": {
+        "projectsCarousel": "Available projects",
+        "loading": "Loading...",
+        "error": "An error occurred. Please try again.",
+        "retry": "Retry",
+        "empty": {
+            "noData": "No data available.",
+            "noProjects": "No projects found.",
+            "noPosts": "No posts found.",
+            "noDescription": "No description provided."
+        }
     }
 }

@@ -8,7 +8,8 @@ import Card from "../Card/Card";
 import Pagination from "../Pagination/Pagination";
 
 export default function Carrousel() {
-  const t = useTranslations("projects");
+  const t = useTranslations("general");
+
   const { repositories, isLoading, error, retry } =
     useGitHubRepositories("AndreTGama");
   const carouselRef = useRef<HTMLDivElement>(null);
@@ -105,7 +106,9 @@ export default function Carrousel() {
       )}
 
       {!isLoading && !error && repositories.length === 0 && (
-        <p className="py-8 text-center text-foreground/70">{t("empty")}</p>
+        <p className="py-8 text-center text-foreground/70">
+          {t("empty.noProjects")}
+        </p>
       )}
 
       {!isLoading && !error && repositories.length > 0 && (
@@ -173,7 +176,7 @@ export default function Carrousel() {
                 draggedRef.current = false;
               }
             }}
-            aria-label={t("title")}
+            aria-label={t("projectsCarousel")}
           >
             {repositories.map((repository) => (
               <Card key={repository.id} repository={repository} />
