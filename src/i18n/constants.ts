@@ -7,4 +7,8 @@ export const LANGUAGES = OBJECT_LANGUAGES.map((lang) => lang.code);
 
 export type Language = (typeof LANGUAGES)[number];
 
+export function isLanguage(value: string): value is Language {
+  return LANGUAGES.some((language) => language === value);
+}
+
 export const DEFAULT_LANGUAGE: Language = 'en';

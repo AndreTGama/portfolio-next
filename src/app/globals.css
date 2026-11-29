@@ -11,7 +11,7 @@
 }
 
 :root {
-  --background: rgb(230, 230, 230);
+  --background: #f6fafc;
   --foreground: rgb(24, 24, 24);
   --button-hover-background: rgb(34, 34, 34);
   --button-hover-foreground: rgb(245, 245, 245);

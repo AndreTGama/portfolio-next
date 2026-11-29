@@ -95,10 +95,10 @@
     },
     "blog": {
         "title": "Blog",
-        "underConstruction": "Under construction",
         "by": "By {author}",
         "backToBlog": "Back to blog",
-        "empty": "No posts found."
+        "empty": "No posts found.",
+        "loadError": "Unable to load posts. Please try again later."
     },
     "contact": {
         "title": "Contact",

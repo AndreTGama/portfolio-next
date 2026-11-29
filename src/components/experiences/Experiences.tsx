@@ -71,7 +71,7 @@ export default function ExperienceTimeline() {
               {experience.title}
             </h3>
 
-            <p className="mt-2 mb-4 max-w-xl leading-7 text-gray-600 dark:text-gray-400">
+            <p className="mt-2 mb-4 text-gray-600 dark:text-gray-400">
               {experience.description}
             </p>
 

@@ -14,9 +14,15 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3001](http://localhost:3001) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+## Blog API
+
+The blog uses the Laravel API endpoint `/api/v1/posts`. By default, it expects the API at
+`http://localhost:8000`; set `BLOG_API_BASE_URL` in `.env.local` if it is running elsewhere
+(for example, `BLOG_API_BASE_URL=http://localhost:8000/api/v1`).
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 

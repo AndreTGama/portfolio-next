@@ -5,22 +5,26 @@
 ### Error
 
 ```
-Input image not found
+FATAL: An unexpected Turbopack error occurred.
+Next.js package not found
 ```
 
 ### Cause
 
-Bug interno do Turbopack.
+Falha interna do Turbopack ao resolver o pacote Next.js. As requisições ainda podem
+responder normalmente, então vários `GET /pt 200` não significam necessariamente um
+loop de redirecionamento.
 
 ### Solution
 
-Execute:
+O servidor de desenvolvimento está configurado para usar webpack. Para executar
+manualmente com webpack:
 
 ```bash
-pnpm dev --webpack
+pnpm exec next dev --webpack
 ```
 
-ou limpe a pasta `.next`.
+Se o erro persistir, pare o servidor e limpe a pasta `.next`.
 
 ---
 

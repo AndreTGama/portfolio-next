@@ -4,22 +4,20 @@ import { notFound } from "next/navigation";
 import { getFormatter, getTranslations, setRequestLocale } from "next-intl/server";
 
 import { Link } from "@/i18n/navigation";
-import { routing } from "@/i18n/routing";
-import { getPostBySlug, getPosts } from "@/services/posts";
+import { isLanguage } from "@/i18n/constants";
+import { getPostBySlug } from "@/services/posts";
 
 type BlogPostPageProps = {
   params: Promise<{ locale: string; slug: string }>;
 };
 
-export function generateStaticParams() {
-  return routing.locales.flatMap((locale) =>
-    getPosts().map((post) => ({ locale, slug: post.slug }))
-  );
-}
-
 export async function generateMetadata({ params }: BlogPostPageProps): Promise<Metadata> {
-  const { slug } = await params;
-  const post = getPostBySlug(slug);
+  const { locale, slug } = await params;
+  if (!isLanguage(locale)) {
+    return {};
+  }
+
+  const post = await getPostBySlug(slug, locale);
 
   if (!post) {
     return {};
@@ -33,9 +31,13 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
   const { locale, slug } = await params;
+  if (!isLanguage(locale)) {
+    notFound();
+  }
+
   setRequestLocale(locale);
 
-  const post = getPostBySlug(slug);
+  const post = await getPostBySlug(slug, locale);
 
   if (!post) {
     notFound();
@@ -56,9 +58,10 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
       <article className="mt-6 space-y-8">
         <header className="space-y-4">
           <p className="text-sm italic text-foreground/70">
-            {post.category} · {t("by", { author: post.author })} ·{" "}
+            {post.category ? `${post.category} · ` : ""}
+            {post.author ? `${t("by", { author: post.author })} · ` : ""}
             <time dateTime={post.publishedAt}>
-              {format.dateTime(new Date(`${post.publishedAt}T00:00:00`), { dateStyle: "long" })}
+              {format.dateTime(new Date(post.publishedAt), { dateStyle: "long" })}
             </time>
           </p>
 
@@ -67,21 +70,41 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
           <p className="text-lg leading-8 text-foreground/70 md:text-xl">{post.excerpt}</p>
         </header>
 
-        <div className="relative aspect-[16/9] w-full overflow-hidden">
-          <Image
-            src={post.thumbnail}
-            alt=""
-            fill
-            priority
-            sizes="(max-width: 1024px) 100vw, 1024px"
-            className="object-cover"
-          />
-        </div>
+        {post.thumbnail ? (
+          <div className="relative aspect-[16/9] w-full overflow-hidden">
+            <Image
+              src={post.thumbnail}
+              alt=""
+              fill
+              priority
+              unoptimized
+              sizes="(max-width: 1024px) 100vw, 1024px"
+              className="object-cover"
+            />
+          </div>
+        ) : null}
 
         <div className="space-y-6 text-lg leading-8">
-          {post.content.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
-          ))}
+          {post.content.map((block, index) => {
+            if (block.type === "paragraph") {
+              return <p key={`${index}-${block.text}`}>{block.text}</p>;
+            }
+
+            return (
+              <div key={`${index}-${block.type}`} className="space-y-4">
+                {block.tabs.map((tab) => (
+                  <section key={`${tab.label}-${tab.language}`} className="space-y-2">
+                    <h2 className="text-sm font-semibold text-foreground/70">
+                      {tab.label} · {tab.language}
+                    </h2>
+                    <pre className="overflow-x-auto rounded-lg bg-foreground/5 p-4 text-sm leading-6">
+                      <code>{tab.code}</code>
+                    </pre>
+                  </section>
+                ))}
+              </div>
+            );
+          })}
         </div>
 
         <ul className="flex flex-wrap gap-2 border-t border-foreground/15 pt-6">

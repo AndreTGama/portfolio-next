@@ -95,10 +95,10 @@
     },
     "blog": {
         "title": "Blog",
-        "underConstruction": "Em construção",
         "by": "Por {author}",
         "backToBlog": "Voltar para o blog",
-        "empty": "Nenhuma postagem encontrada."
+        "empty": "Nenhuma postagem encontrada.",
+        "loadError": "Não foi possível carregar as postagens. Tente novamente mais tarde."
     },
     "contact": {
         "title": "Contato",

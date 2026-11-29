@@ -49,10 +49,10 @@ export default async function LocaleLayout({
   return (
     <html
       lang={locale}
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased bg-white dark:bg-black`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased bg-background dark:bg-black`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col bg-white dark:bg-black p-8">
+      <body className="min-h-full flex flex-col bg-background dark:bg-black p-8">
         <ThemeProvider>
           <NextIntlClientProvider messages={messages}>
             <Navbar />

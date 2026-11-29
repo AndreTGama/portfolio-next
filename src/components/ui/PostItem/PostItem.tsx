@@ -11,10 +11,11 @@ export default function PostItem({ post }: PostItemProps) {
     <article className="grid grid-cols-1 gap-4 border-b border-foreground/15 py-10 md:grid-cols-[1fr_2fr] md:gap-16">
       <div className="space-y-2 text-sm italic text-foreground/70">
         <p>
-          {post.category} · {t("by", { author: post.author })}
+          {post.category ? `${post.category}${post.author ? " · " : ""}` : ""}
+          {post.author ? t("by", { author: post.author }) : ""}
         </p>
         <time dateTime={post.publishedAt} className="block">
-          {format.dateTime(new Date(`${post.publishedAt}T00:00:00`), { dateStyle: "long" })}
+          {format.dateTime(new Date(post.publishedAt), { dateStyle: "long" })}
         </time>
       </div>
 
